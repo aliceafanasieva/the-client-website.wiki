@@ -1,5 +1,5 @@
-## Doel van de opdracht
-Je leert hoe je aan de hand van een user story een (gedeelte van een) website kan ontwerpen en bouwen.
+## Doelstelling
+Je leert hoe je aan de hand van een user story een (gedeelte van een) website kan ontwerpen en bouwen. Het maken van een opdracht voor een opdrachtgever en het presenteren van het resultaat.
 ## Werkwijze
 ### Analyseren
 bijvoorbeeld: grip krijgen op een taak door gesprekken met een opdrachtgever, schrijven van een debriefing, maken van een todo lijst, inventarisatie van bestaande informatie, overzicht creëren, plannen, definition of done etc.
