@@ -1,15 +1,15 @@
 # Debriefing 
 Met de informatie die wij op 25-9-2023 hebben gekregen en begrepen hebben wij de eerste versie gemaakt van onze debriefing. Hierin staat alle informatie en vragen die we nog hadden.  
 ### Contactgegevens 
-Bedrijfsnaam: De Hallen 
+**Bedrijfsnaam:** De Hallen 
 
-Contactpersoon en contactgegevens:  
+**Contactpersoon en contactgegevens: ** 
 
-Myrna de Wit: myrna@dehallen-amsterdam.nl 
+Myrna de Wit - myrna@dehallen-amsterdam.nl 
 
-Datum aanvraag: 22/9/'23 
+**Datum aanvraag:** 22/9/'23 
 
-Datum oplevering: 13/10/'23 
+**Datum oplevering:** 13/10/'23 
 ### Achtergrondinformatie 
 De Hallen is een cultureel centrum gevestigd in de voormalige tramremise uit jaar 1905 in de Kinkerbuurt in Amsterdam Oud-West. In 2013 was de stichting TROM begonnen met renovatie en ontwikkeling van De Hallen. In 2014 opende De Hallen zijn deuren en werd het de hotspot van mode, media, kunst, cultuur, ambachten en kleinschalige werkgelegenheid met een bibliotheek, theater, bioscoop en horeca. 
 De stichting TROM (Tram Remise Ontwikkelings Maatschappij) is een onafhankelijke, niet-gesubsidieerde non-profit organisatie, ontstaan uit de initiatie van de architect André van Stigt. Het is bestaande uit de buurtbewoners van Amsterdam-West en kleine bedrijven, met het doel om cultureel erfgoed van Amsterdam West te behouden en van betekenis te zijn voor de buurt en het pand. En om de buurtbewoners te betrekken bij het buurtleven, met elkaar te verbinden en de afstand tot de arbeidsmarkt voor mensen kleiner te maken. 
