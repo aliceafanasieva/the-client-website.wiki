@@ -37,25 +37,20 @@ Er moet een online platform worden gemaakt waar alle buurtinitiatieven uit Oud-W
 Het karakter van de website moet vriendelijk, toegankelijk en duurzaam toon hebben. Het moet begrijpelijk en overzichtelijk kunnen zijn om een doelgroep van alle leeftijden te betrekken. Het ontwerp moet fris en modern zijn, maar tegelijk ook simpel en niet te experimenteel, je moet makkelijk de weg kunnen vinden. Het principe van de werking kan lijken op de Marktplaats, maar daar hoeft niet sterk aan worden verbonden. 
 Het platform voor de nieuwe Stichting voor buurtinitatieven wilt zich niet per sé sterk te verbinden en associëren met De Hallen, er is daarom een ruimte voor de ontwikkeling van een eigen stijl voor de website. De huisstijl van De Hallen, bedrijfsidentiteit, de kenmerkende kleuren en gebruikelijke fonts hoeven niet allemaal te worden overgenomen bij het ontwerpen van het platform, maar er is wel een verband. tussen De Hallen en het platform voor buurtinitiatieven. Het ontwerp van de website kan worden geïnspireerd door de huisstijl van De Hallen en de sfeer hoeft ook niet te veel afwijken. In de huisstijl van De Hallen wordt ervoor gekozen om de lichte tinten met veel groen en navyblauw te gebruiken, wat een rustgevend en duurzaam gevoel creëert. Misschien zal in het ontwerp van de platform vergelijkbaar kleurkeuze worden gemaakt, maar met een accent op vriendelijkheid, toegankelijkheid en diversiteit, met een actief karakter.
 
-### Randvoorwaarden
-Wat hoort niet bij de oplevering?
-Wat is de planning van het project?
-Wat is noodzakelijk om te kunnen starten met de opdracht?
-Welke teamleden moet je aanstellen?
-Wat is het budget en is er voldoende budget?
-Welke systemen, technieken of expertise zijn nodig?
-Welke specificaties en eisen stelt het bedrijf aan de oplevering?
-Zijn er obstakels denkbaar die extern liggen?
-
-### Gebruikers van het eindresultaat
-Voor wie is de website bedoeld?
-Wie is je doelgroep?
-Wat willen zij bereiken?
-Waarom tonen zij bepaald gedrag?
-Waarop baseren zij hun keuzes?
-Hoe denken zij over het gebruik van het product of dienst?
-
-### Relatie met andere projecten
-Is het onderdeel van een groter system of website? Is er een koppeling naar een ander system? Is het onderdeel van een grote campagne?
-Elk project, elke aanvraag staat in relatie tot een ander onderwerp of project.
+### Randvoorwaarden 
+De bedoeling is om in drie weken een eerste prototype van de website klaar te hebben. Het is noodzakelijk om een duidelijke uitleg van de opdracht te hebben, een laptop om te coderen en pen en papier voor schetsen. Op basis van de schetsen zullen wij dit uitwerken in Visual Studio Code. Wij gebruiken hierbij voornamelijk de talen HTML, CSS en Javascript. De opdracht heeft veel vrijheid wat betekend dat we veel eigen creatieve input kunnen geven. Een obstakel hierbij is wel dat er geen concrete richtlijnen zijn. 
+Gebruikers van het eindresultaat 
+De gebruikers van het eindresultaat zijn buurt bewoners en initiatiefnemers. Deze gebruikers komen voornamelijk op de pagina om zo een indruk te krijgen over wat er in de buurt te doen is. Zij doen dit om zich deel te nemen aan initiatieven en verbinding te leggen tussen hen en andere buurt bewoners. Het zijn gebruikers van diverse leeftijden en achtergronden. Dit is omdat het gaat over verschillende initiatieven voor verschillende leeftijd klasse. Daarom wil de gebruiker kunnen filteren tussen de verschillende activiteiten/ initiatieven zodat ze gemakkelijk komen bij iets wat bij hun interesse past.  
+### Relatie met andere projecten 
+Alhoewel de Hallen groter is dan dit project wilt de hallen niet per se een groot stempel op dit huidige project. Het is wel de bedoeling dat je vanuit de site van de hallen door kan naar de buurtinitiatief pagina. Daarnaast komt er waarschijnlijk een verbinding naar de buurtcampus. 
+ 
+### Vragen die we nog hebben over het project 
+Wat is de content nou eigenlijk? 
+Kunnen we de content specifieker maken? 
+Wie kan het initiatief toevoegen? Is het iedereen uit de buurt of alleen het bedrijf zelf? 
+Heb je een account nodig om iets toe te voegen? / Hoe zien jullie het voor jullie dat iemand iets toevoegt? Bijvoorbeeld een contactformulier. 
+Is er een contentbeheerder voor de website? 
+Zijn er dingen die jullie absoluut niet willen op deze website? 
+Hoe vaak willen jullie contact nemen met ons? 
+Wat moet er echt in de website staan? 
 
