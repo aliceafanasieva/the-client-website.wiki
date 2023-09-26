@@ -3,7 +3,7 @@ Met de informatie die wij op 25-9-2023 hebben gekregen en begrepen hebben wij de
 ### Contactgegevens 
 **Bedrijfsnaam:** De Hallen 
 
-**Contactpersoon en contactgegevens: ** 
+****Contactpersoon en contactgegevens: ** **
 
 Myrna de Wit - myrna@dehallen-amsterdam.nl 
 
