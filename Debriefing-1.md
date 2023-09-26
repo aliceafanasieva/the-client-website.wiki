@@ -2,9 +2,13 @@
 Met de informatie die wij op 25-9-2023 hebben gekregen en begrepen hebben wij de eerste versie gemaakt van onze debriefing. Hierin staat alle informatie en vragen die we nog hadden.  
 ### Contactgegevens 
 Bedrijfsnaam: De Hallen 
+
 Contactpersoon en contactgegevens:  
+
 Myrna de Wit: myrna@dehallen-amsterdam.nl 
+
 Datum aanvraag: 22/9/'23 
+
 Datum oplevering: 13/10/'23 
 ### Achtergrondinformatie 
 De Hallen is een cultureel centrum gevestigd in de voormalige tramremise uit jaar 1905 in de Kinkerbuurt in Amsterdam Oud-West. In 2013 was de stichting TROM begonnen met renovatie en ontwikkeling van De Hallen. In 2014 opende De Hallen zijn deuren en werd het de hotspot van mode, media, kunst, cultuur, ambachten en kleinschalige werkgelegenheid met een bibliotheek, theater, bioscoop en horeca. 
