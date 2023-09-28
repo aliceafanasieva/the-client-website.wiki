@@ -11,7 +11,7 @@ De gebruikers van het eindresultaat zijn buurt bewoners en initiatiefnemers. Dez
 De volgende dingen moeten op de website:
 
 **Een home pagina**
-Homepagina begint met titel "Buurtinitiatieven Oud-West".
+Homepagina begint met titel "Platform Buurtinitiatieven Amsterdam West".
 Op de homepagina staat navigatie bar voor volgende pagina's:  Over ons; Initiatieven; Aanvraag indienen; Contact; 
 Elke button verwijst naar het plek op de webpagina waar de bijhorende informatie staat, of naar een nieuwe pagina. 
 
