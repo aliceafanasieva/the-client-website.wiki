@@ -9,6 +9,7 @@ De bedoeling is om in drie weken een eerste prototype van de website klaar te he
 De gebruikers van het eindresultaat zijn buurt bewoners en initiatiefnemers. Deze gebruikers komen voornamelijk op de pagina om zo een indruk te krijgen over wat er in de buurt te doen is. Zij doen dit om zich deel te nemen aan initiatieven en verbinding te leggen tussen hen en andere buurt bewoners. Het zijn gebruikers van diverse leeftijden en achtergronden. Dit is omdat het gaat over verschillende initiatieven voor verschillende leeftijd klasse. Daarom wil de gebruiker kunnen filteren tussen de verschillende activiteiten/ initiatieven zodat ze gemakkelijk komen bij iets wat bij hun interesse past.
 
 De volgende dingen moeten op de website:
+
 **Een home pagina**
 Homepagina begint met titel "Buurtinitiatieven Oud-West".
 Op de homepagina staat navigatie bar voor volgende pagina's:  Over ons; Initiatieven; Aanvraag indienen; Contact; 
