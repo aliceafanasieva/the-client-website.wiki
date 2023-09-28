@@ -11,15 +11,18 @@ De gebruikers van het eindresultaat zijn buurt bewoners en initiatiefnemers. Dez
 De volgende dingen moeten op de website:
 
 **Een home pagina**
+
 Homepagina begint met titel "Buurtinitiatieven Oud-West".
 Op de homepagina staat navigatie bar voor volgende pagina's:  Over ons; Initiatieven; Aanvraag indienen; Contact; 
 Elke button verwijst naar het plek op de webpagina waar de bijhorende informatie staat, of naar een nieuwe pagina. 
 
 **Over ons**
+
 Hier staat een kort stukje tekst met de beschrijving van wie de organisatie is waaruit de website komt, en wat is de bedoeling van dat website. Bijvoorbeeld:
 "Ons organisatie wilt de buurtbewoners helpen en ondersteunen met hun initiatieven in de buurt Oud-West. Heb je een plan of initiatief waar je omgeving van opvrolijkt en verbetert? Hier kunt u een aanvraag maken om initiatief te plaatsen, andere initiatiefnemers opzoeken en nieuwe verbindingen leggen."
 
 **Initiatieven**
+
 Lijst van maatschappelijke organisaties en initiatieven; 
 Filter optie waarmee je kan filtreren op basis van datum geplaatst en categorie.
 Mogelijke categorieen op basis van gegeven lijst maatschappelijke organisaties en initiatieven: 
