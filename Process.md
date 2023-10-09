@@ -1,5 +1,5 @@
-## Werkwijze
-### Analyseren
+# Werkwijze
+## Analyseren
 bijvoorbeeld: grip krijgen op een taak door gesprekken met een opdrachtgever, schrijven van een debriefing, maken van een todo lijst, inventarisatie van bestaande informatie, overzicht creëren, plannen, definition of done etc.
 
 Er moet een online platform worden gemaakt waar alle buurtinitiatieven uit Oud-West komen te staan. De bedoeling is dat de gerichte doelgroep een initiatief kunnen voorstellen door het op het platform te publiceren, en dat de mensen met een vraag naar een bepaald initiatief hen kunnen vinden en contact met hen kunnen opnemen of vice versa. Het karakter van de website moet vriendelijk, toegankelijk en een duurzame toon hebben. Het moet begrijpelijk en overzichtelijk zijn om een doelgroep van alle leeftijden en afkomst te betrekken. Het ontwerp moet fris en modern zijn, maar tegelijk ook simpel en niet te experimenteel, je moet makkelijk de weg kunnen vinden. Het eindresultaat wilt inspiratie hebben van Marktplaats, maar daarentegen hoeft het niet een replica te worden. Het platform voor de nieuwe Stichting voor buurtinitiatieven wil zich niet per sé associëren met De Hallen, er is daarom ruimte voor de ontwikkeling van een eigen stijl voor de website. 
@@ -38,18 +38,18 @@ Regels;
 Contactgegevens, gmail, adres etc.
 
 
-### Ontwerpen
+## Ontwerpen
 bijvoorbeeld: het maken van idee-schetsen, customer journey, breakdown chart, wireflows, navigatiestructuur en layout.
 
 Het ontwerpen van de website wordt een pittige taak, omdat de opdrachtgever geen duidelijke richtlijnen gaf van wat er op de website precies moet staan. Daarom heb ik natuurlijk veel vrijheid om website op te bouwen.
 
 
-### Bouwen
+## Bouwen
 bijvoorbeeld: toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling, werken volgens conventies en wetgeving, documenteren en bijhouden van een changelog.
 
-## Conventies
+**### Conventies**
 
-# Conventie 1
+### Conventie 1
 <img width="1207" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/bf880836-da6a-4a8d-8be9-5330f01f9a39">
 
 # Conventie 2
