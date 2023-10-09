@@ -53,13 +53,19 @@ bijvoorbeeld: toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling,
 
 <img width="1207" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/bf880836-da6a-4a8d-8be9-5330f01f9a39">
 
+Om mijn code duidelijk te maken voor degene die het leest, om het overzichtelijk te maken wat de bedoeling van een bepaalde stuk code is en waarom ik deze oplossingen heb gebruikt. 
+
 **Conventie 2**
 
 <img width="1238" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/a0190dd3-416e-4454-bdeb-da0c8bed15ee">
 
+Door alt hebben blinde gebruikers of gebruikers die de visuele element niet kunnen zien of tonen meer idee van waar het onverstoorde element over ging. 
+
 **Conventie 3**
 
 <img width="1225" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/111ac294-1e55-4856-8d42-8a3a8c23add8">
+
+
 
 **Conventie 4**
 
@@ -68,6 +74,8 @@ bijvoorbeeld: toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling,
 **Conventie 5**
 
 <img width="410" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/bb2bf7b6-8436-45ea-9a3c-0f9e88ff7fd9">
+
+
 
 
 ## Integreren
