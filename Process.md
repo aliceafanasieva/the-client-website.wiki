@@ -50,18 +50,23 @@ bijvoorbeeld: toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling,
 ### Conventies
 
 **Conventie 1**
+
 <img width="1207" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/bf880836-da6a-4a8d-8be9-5330f01f9a39">
 
 **Conventie 2**
+
 <img width="1238" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/a0190dd3-416e-4454-bdeb-da0c8bed15ee">
 
 **Conventie 3**
+
 <img width="1225" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/111ac294-1e55-4856-8d42-8a3a8c23add8">
 
 **Conventie 4**
+
 <img width="679" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/84a0f053-7789-44aa-ae3f-b8e285e47b73">
 
 **Conventie 5**
+
 <img width="410" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/bb2bf7b6-8436-45ea-9a3c-0f9e88ff7fd9">
 
 
