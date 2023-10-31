@@ -51,6 +51,30 @@ Voordat ik begon met schetsen heb ik een kleine brainstorm gemaakt van ideen ove
 Ik heb naar de werken van andere web designers gekeken om naar hun oplossingen te kijken en mezelf te laten inspireren voor de ontwikkeling van de website. 
 <img width="558" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/1ec1f65c-9c6b-428a-a2bb-180593a54f64">
 
+### Wireflow 1
+Eerste versie van de wireflow, ik heb hier geprobeerd om maximaal goed schets maken van de uiteindelijke website, met stap-voor-stap wat de gebruiker van de website moet zien bij het doorlopen van de website. Ik heb uiterlijk niet alle pagina's uitgewerkt, omdat ik nog niet heb bedacht hoe ze uiteindelijk moeten uitzien, maar de belangrijkste en eerste pagina's (home, initiatieven overzicht) heb ik wel goed uitgewerkt. 
+<img width="931" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/f3c5e3b4-a05a-4cdc-bc00-c07396ac8e85">
+[link naar Figma](https://www.figma.com/file/h9YuXtlk06eLHowz75Jy2e/wireflow?type=design&node-id=0%3A1&mode=design&t=1eUVKOo6JWmLJYuJ-1)
+
+### Wireflow 2
+Na de feedback van opdrachtgever heb ik mijn ontwerp aangepast. In de feedback stond onder andere dat de gebruiker van de website meteen het idee moet krijgen waar de website over gaat. Dus ook meteen de overzicht (van een aantal) initiatieven tevoorschijn krijgt. 
+Ook hier heb ik het meest belangrijke pagina's uitgewerkt, maar in de vervolg ga ik door met de rest. 
+
+<img width="654" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/e2814a78-0b1a-4508-910a-4f6c62d98f36">
+
+<img width="654" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/a4a365ab-e2c2-4900-9979-45f26450c1f5">
+
+<img width="654" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/6db9f72c-b81d-4eca-ac66-8e86d5df231b">
+
+<img width="654" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/bc16fd95-1fa1-4688-9f88-555d4721cf63">
+
+<img width="654" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/8ed8b9cb-ceaf-4e69-90e7-afc4fdca0e58">
+
+
+<img width="654" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/00698ee2-bc7a-4972-b4d9-a64381cf2ef7">
+
+
+[link naar Figma](https://www.figma.com/file/h9YuXtlk06eLHowz75Jy2e/wireflow?type=design&node-id=35%3A63&mode=design&t=1eUVKOo6JWmLJYuJ-1)
 
 ## Bouwen
 bijvoorbeeld: toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling, werken volgens conventies en wetgeving, documenteren en bijhouden van een changelog.
