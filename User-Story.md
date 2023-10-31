@@ -1,1 +1,8 @@
-Hier staat de [link](https://github.com/fdnd-agency/de-hallen/blob/0285f6240559207a2694f847ee124872c94085f1/README.md) naar de user story van De Hallen. 
+User story 1:
+
+Als buurtbewoner van Amsterdam West wil ik een overzicht van alle buurtinitiatieven kunnen bekijken, zodat ik een indruk kan krijgen van wat er allemaal te doen is in de wijk.
+
+
+User story 2:
+
+Als buurtbewoner van Amsterdam West wil ik meer informatie over een initiatief kunnen bekijken, zodat ik kan zien of ik mij bij het initiatief wil aansluiten.
