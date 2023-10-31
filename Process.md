@@ -43,6 +43,14 @@ bijvoorbeeld: het maken van idee-schetsen, customer journey, breakdown chart, wi
 
 Het ontwerpen van de website wordt een pittige taak, omdat de opdrachtgever geen duidelijke richtlijnen gaf van wat er op de website precies moet staan. Daarom heb ik natuurlijk veel vrijheid om website op te bouwen.
 
+### Brainstorm 
+Voordat ik begon met schetsen heb ik een kleine brainstorm gemaakt van ideen over de website. 
+<img width="379" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/56d43f1b-eca2-4e12-974f-7a2b8e777626">
+
+### Inspiratie
+Ik heb naar de werken van andere web designers gekeken om naar hun oplossingen te kijken en mezelf te laten inspireren voor de ontwikkeling van de website. 
+<img width="558" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/1ec1f65c-9c6b-428a-a2bb-180593a54f64">
+
 
 ## Bouwen
 bijvoorbeeld: toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling, werken volgens conventies en wetgeving, documenteren en bijhouden van een changelog.
