@@ -51,6 +51,11 @@ Voordat ik begon met schetsen heb ik een kleine brainstorm gemaakt van ideen ove
 Ik heb naar de werken van andere web designers gekeken om naar hun oplossingen te kijken en mezelf te laten inspireren voor de ontwikkeling van de website. 
 <img width="558" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/1ec1f65c-9c6b-428a-a2bb-180593a54f64">
 
+### Schetsen
+<img width="785" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/5f703885-c400-4a65-9958-048ed8e18ff6">
+
+[link naar Figma](https://www.figma.com/file/JDagO0SqE6iWHQzSSlvsr7/schetsen?type=design&node-id=0%3A1&mode=design&t=3hO8gRdhtSRuXDNZ-1)
+
 ### Wireflow 1
 Eerste versie van de wireflow, ik heb hier geprobeerd om maximaal goed schets maken van de uiteindelijke website, met stap-voor-stap wat de gebruiker van de website moet zien bij het doorlopen van de website. Ik heb uiterlijk niet alle pagina's uitgewerkt, omdat ik nog niet heb bedacht hoe ze uiteindelijk moeten uitzien, maar de belangrijkste en eerste pagina's (home, initiatieven overzicht) heb ik wel goed uitgewerkt. 
 <img width="931" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/f3c5e3b4-a05a-4cdc-bc00-c07396ac8e85">
