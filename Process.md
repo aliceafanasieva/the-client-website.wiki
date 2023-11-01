@@ -44,7 +44,7 @@ bijvoorbeeld: het maken van idee-schetsen, customer journey, breakdown chart, wi
 Het ontwerpen van de website wordt een pittige taak, omdat de opdrachtgever geen duidelijke richtlijnen gaf van wat er op de website precies moet staan. Daarom heb ik natuurlijk veel vrijheid om website op te bouwen.
 
 ### Brainstorm 
-Voordat ik begon met schetsen heb ik een kleine brainstorm gemaakt van ideen over de website. 
+Voordat ik begon met schetsen heb ik een kleine brainstorm gemaakt van ideen over de website.   
 <img width="379" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/56d43f1b-eca2-4e12-974f-7a2b8e777626">
 
 ### Inspiratie
@@ -58,7 +58,7 @@ Ik heb naar de werken van andere web designers gekeken om naar hun oplossingen t
 
 ### Wireflow 1
 Eerste versie van de wireflow, ik heb hier geprobeerd om maximaal goed schets maken van de uiteindelijke website, met stap-voor-stap wat de gebruiker van de website moet zien bij het doorlopen van de website. Ik heb uiterlijk niet alle pagina's uitgewerkt, omdat ik nog niet heb bedacht hoe ze uiteindelijk moeten uitzien, maar de belangrijkste en eerste pagina's (home, initiatieven overzicht) heb ik wel goed uitgewerkt. 
-<img width="931" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/f3c5e3b4-a05a-4cdc-bc00-c07396ac8e85">
+<img width="931" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/f3c5e3b4-a05a-4cdc-bc00-c07396ac8e85">.  
 [link naar Figma](https://www.figma.com/file/h9YuXtlk06eLHowz75Jy2e/wireflow?type=design&node-id=0%3A1&mode=design&t=1eUVKOo6JWmLJYuJ-1)
 
 ### Wireflow 2
@@ -79,7 +79,19 @@ Ook hier heb ik het meest belangrijke pagina's uitgewerkt, maar in de vervolg ga
 <img width="654" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/00698ee2-bc7a-4972-b4d9-a64381cf2ef7">
 
 
-[link naar Figma](https://www.figma.com/file/h9YuXtlk06eLHowz75Jy2e/wireflow?type=design&node-id=35%3A63&mode=design&t=1eUVKOo6JWmLJYuJ-1)
+[link naar Figma](https://www.figma.com/file/h9YuXtlk06eLHowz75Jy2e/wireflow?type=design&node-id=35%3A63&mode=design&t=1eUVKOo6JWmLJYuJ-1).   
+
+
+### Tablet versie
+
+<img width="484" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/401bb38b-e296-46fb-9b31-b8bebe39c696">.  
+<img width="484" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/c73dc285-a030-438d-8f8d-80347d68800b">
+
+
+### Mobile versie
+
+<img width="572" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/6c82dfd1-64db-421e-8d52-d1d6972892d4">  <img width="572" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/37b06b84-b228-4701-a870-43f3714b13c9">
+
 
 ## Bouwen
 bijvoorbeeld: toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling, werken volgens conventies en wetgeving, documenteren en bijhouden van een changelog.
