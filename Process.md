@@ -90,7 +90,7 @@ Ook hier heb ik het meest belangrijke pagina's uitgewerkt, maar in de vervolg ga
 
 ### Mobile versie
 
-<img width="572" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/6c82dfd1-64db-421e-8d52-d1d6972892d4">  <img width="572" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/37b06b84-b228-4701-a870-43f3714b13c9">
+<img width="572" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/6c82dfd1-64db-421e-8d52-d1d6972892d4"><img width="572" alt="image" src="https://github.com/aliceafanasieva/the-client-website/assets/66431299/37b06b84-b228-4701-a870-43f3714b13c9">
 
 
 ## Bouwen
